@@ -4,6 +4,10 @@
 
 I build practical software across web applications, AI, machine learning, and systems. I enjoy taking ideas from prototype to useful, reliable products.
 
+## 🌐 Portfolio
+
+**[Visit my interactive portfolio →](https://adonsportfolio.ai.studio)** — explore my work, projects, and career journey.
+
 ## Projects
 
 Explore my projects below—each one has its own entry and repository or live-site link.
@@ -29,10 +33,6 @@ Explore my projects below—each one has its own entry and repository or live-si
 | **CSE470 Project** | Course project. | [Repository](https://github.com/Adon159/CSE470-Project) |
 | **Practice Portfolio** | Portfolio practice project. | [Repository](https://github.com/Adon159/Practice_portfolio) |
 | **Web Portfolio** | Portfolio project. | [Repository](https://github.com/Adon159/web_porfolio) |
-
-## 🌐 Portfolio
-
-**[Visit my interactive portfolio →](https://adonsportfolio.ai.studio)** — explore my work, projects, and career journey.
 
 ## What I’m interested in
 
