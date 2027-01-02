@@ -2,6 +2,10 @@
 
 **Computer Science student · Software engineering · AI/ML · Web development**
 
+## 🌐 Portfolio
+
+**[Visit my interactive portfolio →](https://adonsportfolio.ai.studio)** — explore my work, projects, and career journey.
+
 I build practical software across web applications, AI, machine learning, and systems. I enjoy taking ideas from prototype to useful, reliable products.
 
 ## Featured projects
