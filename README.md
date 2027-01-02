@@ -1,27 +1,23 @@
 # Adon Ahmed Joy
 
-**Computer Science student | Software engineering, AI/ML, and web development**
+**Computer Science student · Software engineering · AI/ML · Web development**
 
-I build practical software across full-stack web development, machine learning, networking, and algorithmic problem solving. I enjoy turning ideas into reliable, accessible applications and continuously improving through hands-on projects.
+I build practical software across web applications, AI, machine learning, and systems. I enjoy taking ideas from prototype to useful, reliable products.
 
-## Featured Projects
+## Featured projects
 
-- [AI-Messenger](https://github.com/Adon159/AI-Messenger) - AI-powered messaging application built with modern web technologies.
-- [LAN Explorer](https://github.com/Adon159/lan-explorer) - Local network and infrastructure exploration tool built with TypeScript.
-- [TryOnApp](https://github.com/Adon159/TryOnApp) - Virtual try-on application.
-- [Flood Detection Website](https://github.com/Adon159/Flood-Detection-Website) - A web application for flood detection and monitoring.
-- [NeetCode Submissions](https://github.com/Adon159/neetcode-submissions) - Python solutions to NeetCode problem sets.
-- [LeetCode Solutions](https://github.com/Adon159/Leetcode_Solutions) - Python solutions for algorithm and data structure practice.
+| Project | What it does | Live site |
+| --- | --- | --- |
+| **BCS Archive & Growth Desk** | BCS Preliminary practice, past-paper archive, and progress analytics. | [Open app](https://bcs-archive-beige.vercel.app) |
+| **Rusty Files** | A fast, modern file manager for Windows and macOS. | [rustyfiles.com](https://rustyfiles.com) · [Source](https://github.com/Adon159/rustyfiles) |
+| **ChalkLine** | AI-assisted note-taking app. | [Open app](https://chalkline-green.vercel.app) |
+| **Flood Detection** | A web application for flood detection and monitoring. | [Open app](https://flood-detection-website.vercel.app) · [Source](https://github.com/Adon159/Flood-Detection-Website) |
 
-## Interests
+## More projects
 
-- Full-stack web development
-- Artificial intelligence and machine learning
-- Networking and systems
-- Data structures and algorithms
+- [AI Messenger](https://github.com/Adon159/AI-Messenger) · [LAN Explorer](https://github.com/Adon159/lan-explorer) · [TryOnApp](https://github.com/Adon159/TryOnApp)
+- [NeetCode submissions](https://github.com/Adon159/neetcode-submissions) · [LeetCode solutions](https://github.com/Adon159/Leetcode_Solutions)
 
-## GitHub Activity
+## What I’m interested in
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Adon159&show_icons=true&theme=transparent&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Adon159&layout=compact&theme=transparent&hide_border=true)
+Full-stack engineering, AI/ML, networking and systems, and data structures and algorithms.
